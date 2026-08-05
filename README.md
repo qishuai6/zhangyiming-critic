@@ -182,14 +182,19 @@
 
 ## 安装
 
-1. 克隆本仓库
+**一句话安装命令（推荐，直接复制到终端执行）：**
+
 ```bash
 git clone https://github.com/qishuai6/zhangyiming-critic.git ~/.workbuddy/skills/zhangyiming-critic
 ```
 
-2. 在 WorkBuddy 中使用
+> 如果你的环境还没有 git，也可以用一行 curl 下载解压：
+> ```bash
+> curl -sL https://github.com/qishuai6/zhangyiming-critic/archive/refs/heads/main.zip -o /tmp/zyc.zip && unzip -oq /tmp/zyc.zip -d ~/.workbuddy/skills/ && mv ~/.workbuddy/skills/zhangyiming-critic-main ~/.workbuddy/skills/zhangyiming-critic && rm /tmp/zyc.zip
+> ```
 
-触发方式：
+执行完成后，在 WorkBuddy 中即可触发使用：
+
 - "用张一鸣视角看看这个"
 - "让一鸣来审一下"
 - "帮我用张一鸣的方式改一下"
